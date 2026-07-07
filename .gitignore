@@ -31,5 +31,15 @@ env/
 .DS_Store
 Thumbs.db
 
+# STM32 / Keil MDK build artifacts
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.axf
+*.lst
+*.map
+
 # Temporary output
 training_output.txt
